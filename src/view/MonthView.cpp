@@ -40,6 +40,7 @@ void MonthView::draw(Adafruit_GFX& view){
   view.drawRoundRect(0, 0, width, height, 10, color);
   view.fillRect(0, height / 5, width, 10, color);
   view.setCursor(40, (height/5) + 30);
+  view.setFont(&FreeMonoBold9pt7b);
   for(int counter = 1; counter <= 7; counter++){
     view.print(days[counter-1]);
     view.setCursor(40 + (counter * columnWidth), view.getCursorY());
