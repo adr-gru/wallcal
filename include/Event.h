@@ -1,12 +1,13 @@
 #pragma once
-#include <string>
-#include <cstdint>
+#include <string> 
+
 class Event {
 
   public:
+    Event(std::string, uint16_t startDate, uint16_t endDate, bool allDay);
     std::string title;
-    int64_t startDate;
-    int64_t endDate;
+    uint16_t startDate;
+    uint16_t endDate;
     bool allDay;
 
 };
